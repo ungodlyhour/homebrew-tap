@@ -3,7 +3,7 @@
 A Jellyfin client for Apple silicon with macOS 12 or newer.
 
 ```sh
-brew install --cask zackpollard/everyfin/everyfin
+brew install --cask ungodlyhour/tap/everyfin
 brew upgrade --cask everyfin
 ```
 
