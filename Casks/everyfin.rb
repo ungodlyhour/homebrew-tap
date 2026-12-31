@@ -1,6 +1,6 @@
 cask "everyfin" do
-  version "0.13.0"
-  sha256 "c2aafeb3ec53e73be4bc8490e06401716c3ba9820ed65cef7f9c7c35070510bc"
+  version "0.14.0"
+  sha256 "0556d498f17a7339b7111ad126b7d1b0cb479e2bfb2b8e2d4e502f727d26383d"
 
   url "https://github.com/ungodlyhour/everyfin/releases/download/v#{version}/everyfin-#{version}.dmg",
       verified: "github.com/ungodlyhour/everyfin/"
